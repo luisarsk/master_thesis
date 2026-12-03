@@ -58,3 +58,7 @@ pip install -r requirements.txt
 - `regionalmeancalculator.py`: Calculate mean CF for a specific region
 - `weatherbench_download_era5_copy.py`: Download ERA5 data from weatherbench2 at specific time and spatial resolution
 
+## Data
+
+Download ERA5, IFS and Pangu data from Weatherbench (follow instructions in the scripts). Download C3S data from Copernicus Climate store: https://cds.climate.copernicus.eu/datasets/sis-energy-derived-reanalysis?tab=overview
+
